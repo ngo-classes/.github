@@ -1,12 +1,14 @@
 # Core repositories
 
+Most of the repositories are private unless otherwise indicated. 
+
 ## Lecture Nodes:
 
-- [Lecture Nodes](https://github.com/ngo-classes/lecture-notes) (private)
+- [Lecture Nodes](https://github.com/ngo-classes/lecture-notes) 
 
 ## Utilities:
 
-- [Grading Scripts](https://github.com/ngo-classes/grading-scripts) (private)
+- [Grading Scripts](https://github.com/ngo-classes/grading-scripts) 
 
 ## CSC231: Computer Systems
 

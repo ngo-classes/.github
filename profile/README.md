@@ -4,7 +4,7 @@ Most of the repositories are private unless otherwise indicated.
 
 ## Lecture Nodes:
 
-- [Lecture Nodes](https://github.com/ngo-classes/lecture-notes) 
+- [Lecture Notes](https://github.com/ngo-classes/lecture-notes) 
 
 ## Utilities:
 

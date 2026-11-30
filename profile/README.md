@@ -1,5 +1,9 @@
 # Core repositories
 
+## Lecture Nodes:
+
+- [Lecture Nodes](https://github.com/ngo-classes/lecture-notes) (private)
+
 ## Utilities:
 
 - [Grading Scripts](https://github.com/ngo-classes/grading-scripts) (private)
